@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/src/main/sql/CreateDatabase.sql" value="428840b9-f834-486b-b5ba-d77e4d35e14b" />
+    <file url="file://$PROJECT_DIR$/src/main/sql/CreateTables.sql" value="428840b9-f834-486b-b5ba-d77e4d35e14b" />
+    <file url="file://$PROJECT_DIR$/src/main/sql/DropDB.sql" value="428840b9-f834-486b-b5ba-d77e4d35e14b" />
+    <file url="file://$PROJECT_DIR$/src/main/sql/InsertRecords.sql" value="428840b9-f834-486b-b5ba-d77e4d35e14b" />
+    <file url="file://$PROJECT_DIR$/src/main/sql/SelectRecords.sql" value="428840b9-f834-486b-b5ba-d77e4d35e14b" />
+    <file url="file://$PROJECT_DIR$/src/main/sql/UpdateRecords.sql" value="428840b9-f834-486b-b5ba-d77e4d35e14b" />
+  </component>
+</project>
